@@ -1,0 +1,3 @@
+Write a program that creates two processes acting as a producer and a consumer, respectively. The producer will open the file named /tmp/datos.txt and read the characters stored in it. The consumer must calculate and print to standard output the number of characters stored in that file without reading from the file itself.
+
+Communication between the two processes must be done using a pipe. Furthermore, the parent process must abort the execution of both child processes if they have not finished executing after 60 seconds.
